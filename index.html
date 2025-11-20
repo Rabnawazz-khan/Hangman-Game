@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hangman Game</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="container">
+    <h1 class="title">Hangman</h1>
+
+    <div id="word" class="word"></div>
+
+    <div class="wrong-box">
+      <span>Wrong:</span>
+      <div id="wrong"></div>
+    </div>
+
+    <div class="keyboard" id="keyboard"></div>
+  </div>
+
+  <div id="popup" class="popup hidden">
+    <div class="popup-box">
+      <h2 id="message"></h2>
+      <button id="play-again">Play Again</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,140 @@
+/* Global Styles */
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #1e1e1e, #343a40);
+  color: #fff;
+  display: flex;
+  justify-content: center;
+  padding: 20px;
+  min-height: 100vh;
+}
+
+.container {
+  width: 100%;
+  max-width: 450px;
+  text-align: center;
+  animation: fadeIn 0.6s ease-in-out;
+}
+
+.title {
+  margin-bottom: 25px;
+  font-size: 38px;
+  font-weight: 700;
+  color: #00e676;
+}
+
+/* Word Display */
+.word {
+  display: flex;
+  justify-content: center;
+  font-size: 34px;
+  letter-spacing: 10px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+.word span {
+  display: inline-block;
+  padding: 5px;
+}
+
+/* Wrong letters */
+.wrong-box {
+  margin-bottom: 20px;
+  font-size: 18px;
+  opacity: 0.8;
+}
+
+#wrong {
+  letter-spacing: 6px;
+  font-size: 20px;
+}
+
+/* Keyboard Grid */
+.keyboard {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(45px, 1fr));
+  gap: 8px;
+  margin-top: 20px;
+}
+
+.key {
+  padding: 12px 0;
+  background: #222;
+  border-radius: 10px;
+  border: none;
+  color: #fff;
+  font-size: 18px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.25s;
+}
+
+.key:active {
+  transform: scale(0.9);
+}
+
+.key:hover {
+  background: #00e676;
+  color: #000;
+}
+
+.key:disabled {
+  background: #555;
+  color: #aaa;
+}
+
+/* Popup */
+.popup {
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%;
+  height: 100%;
+  backdrop-filter: blur(6px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.popup-box {
+  background: #222;
+  padding: 25px;
+  width: 260px;
+  border-radius: 15px;
+  text-align: center;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.5);
+}
+
+.popup.hidden {
+  display: none;
+}
+
+button {
+  margin-top: 15px;
+  padding: 12px 20px;
+  border: none;
+  background: #00e676;
+  color: #000;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 18px;
+  font-weight: 600;
+  transition: 0.2s;
+}
+
+button:hover {
+  transform: scale(1.05);
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+  .title { font-size: 32px; }
+  .word { font-size: 28px; }
+  .key { font-size: 16px; padding: 10px 0; }
+}
